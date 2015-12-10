@@ -1,6 +1,6 @@
 # Comments
 
-Comments starts with "/*" and ends with "*/"
+Comments starts with "/\*" and ends with "\*/"
 
 ```css
 
