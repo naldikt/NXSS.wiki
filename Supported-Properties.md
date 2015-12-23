@@ -32,13 +32,14 @@ Properties
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)*
+* color *(Color)*
 
 #### UIButton
  
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)*
-
+* color *(Color)*
 
 
 Values
