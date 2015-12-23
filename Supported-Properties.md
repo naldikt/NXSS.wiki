@@ -1,0 +1,59 @@
+Here is the list of supported properties.  If what you're looking for is not here, then it doesn't exist and we'll need to support it.
+
+Special Instructions
+----
+
+#### Fonts
+There are 3 properties related to fonts:  *font-family, font-style, font-size*.  At the very least you must specify *font-family* for NXSS to work with and the rest can be inferred from current font. Internally NXSS combines *font-family* and *font-style* together into one string and asks iOS to return the UIFont associated with the string. This is intentional as to allow better refactoring on your style guide in case you have situation where the only difference between fonts is the style.  
+e.g. You can do this:
+```css
+$fontFamily: Helvetica
+.small-font {
+  font-family: $fontFamily;
+}
+.big-font {
+  font-family: $fontFamily;
+  font-style: Bold
+}
+```
+
+Properties
+----
+
+#### UIView
+
+* background-color *(Color) or (GradientColor)*
+* border-color *(Color)*
+* border-width *(Number)*
+* corner-radius *(Number) or circle*
+
+#### UILabel
+
+* font-family *(FontFamilyString)*
+* font-style *(FontSizeString)*
+* font-size *(Number)*
+
+#### UIButton
+ 
+* font-family *(FontFamilyString)*
+* font-style *(FontSizeString)*
+* font-size *(Number)*
+
+
+
+Values
+----
+
+* **Color** - A color, can be rgb/a, hex, UIColor.
+   * Sample:  rgba(255,255,255,1)
+   * Sample:  #A43211 
+   * Sample:  cyan
+* **GradientColor** - only supports linear-gradient to-bottom and to-right.
+   * Top to Bottom linear gradient e.g. linear-gradient( to bottom , #AB1212 , cyan )
+   * Left to Right linear gradient e.g. linear-gradient( to right , rgba(255,255,255,1) , $somePredefinedColorVariable )
+* **FontFamilyString** - Camel-cased base font name e.g. Helvetica, AmericanTypewriter, AvenirNext, Bakersville.
+* **FontSizeString** - This is the part that comes after hypen in a font name e.g. Italic, Bold.
+* **Number** - A number, can be Int or Float.
+
+
+
