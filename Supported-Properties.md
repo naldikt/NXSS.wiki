@@ -33,13 +33,14 @@ Properties
 * font-style *(FontSizeString)*
 * font-size *(Number)*
 * color *(Color)*
+* label-image-hex *(Hex)*
 
 #### UIButton
  
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)*
-* color *(Color)*
+* label-image-hex *(Hex)*
 
 
 Values
@@ -55,6 +56,7 @@ Values
 * **FontFamilyString** - Camel-cased base font name e.g. Helvetica, AmericanTypewriter, AvenirNext, Bakersville.
 * **FontSizeString** - This is the part that comes after hypen in a font name e.g. Italic, Bold.
 * **Number** - A number, can be Int or Float.
+* **Hex** - The compacted hex string
 
 
 
