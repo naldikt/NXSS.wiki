@@ -33,14 +33,14 @@ Properties
 * font-style *(FontSizeString)*
 * font-size *(Number)*
 * color *(Color)*
-* label-image-hex *(Hex)*
+* string *(String)* - Intended for image string.
 
 #### UIButton
  
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)*
-* label-image-hex *(Hex)*
+* string *(String)* - Intended for image string.
 
 
 Values
