@@ -32,7 +32,7 @@ Properties
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)*
-* color *(Color)*
+* color *(Color)* - Text Color
 * string *(String)* - Intended for image string.
 
 #### UIButton
@@ -40,6 +40,7 @@ Properties
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)*
+* color *(Color)* - Text Color
 * string *(String)* - Intended for image string.
 
 
