@@ -43,6 +43,11 @@ Properties
 * color *(Color)* - Text Color
 * string *(String)* - Intended for image string.
 
+#### UINavigationBar
+
+* bar-tint-color *(Color)* - Color of the navigation bar and status bar.
+* tint-color *(Color)* - Color of bar items.
+
 
 Values
 ----
