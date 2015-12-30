@@ -4,7 +4,7 @@ Special Instructions
 ----
 
 #### Fonts
-There are 3 properties related to fonts:  *font-family, font-style, font-size*.  At the very least you must specify *font-family* for NXSS to work with and the rest can be inferred from current font. Internally NXSS combines *font-family* and *font-style* together into one string and asks iOS to return the UIFont associated with the string. This is intentional as to allow better refactoring on your style guide in case you have situation where the only difference between fonts is the style.  
+There are 3 properties related to fonts:  *font-family, font-style, font-size*.  In General you must specify *font-family* for NXSS to work with and the rest can be inferred from current font. Exception may apply for some UIKit classes (e.g. UINavigationBar) where we could not infer at all; if so it'll be mentioned in Properties section below. Internally NXSS combines *font-family* and *font-style* together into one string and asks iOS to return the UIFont associated with the string. This is intentional as to allow better refactoring on your style guide in case you have situation where the only difference between fonts is the style.  
 e.g. You can do this:
 ```css
 $fontFamily: Helvetica
@@ -47,7 +47,10 @@ Properties
 
 * bar-tint-color *(Color)* - Color of the navigation bar and status bar.
 * tint-color *(Color)* - Color of bar items.
-
+* font-family *(FontFamilyString)*
+* font-style *(FontSizeString)*
+* font-size *(Number)* - Required.
+* color *(Color)* - Text Color
 
 Values
 ----
