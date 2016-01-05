@@ -126,4 +126,8 @@ Nothing stopping you to import many files.
 
 ```
 
+# Assignment
 
+Similar to NUI, you can specify the rule sets to use two different ways:
+- In xib, goto the view's "User Defined Runtime Attributes", and specify "nxssClass" (String) with the class name.  Note that when specifying nxssClass assignment you just need to put in the name without the period in the front.
+- In-line, by assigning view.nxssClass = "className"
