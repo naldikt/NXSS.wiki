@@ -15,7 +15,7 @@ RuleSet {
 
 ```
 
-# Class
+# Class (NXSS-class)
 
 Rule sets which start with a period (.)
 
@@ -27,7 +27,7 @@ Rule sets which start with a period (.)
 
 ```
 
-# Element 
+# Element  (UIKit-class)
 
 Rule sets to be applied to all UIKit base classes.  See Supported Declarations for supported elements.
 
