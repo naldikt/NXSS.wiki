@@ -64,6 +64,9 @@ Properties
 * font-style *(FontSizeString)*
 * font-size *(Number)* - Required.
 * color *(Color)* - Text Color
+* translucent *(Boolean)*
+* background-image *(Image)* - For Default metric.
+* shadown-image *(Image)*
 
 Values
 ----
@@ -79,6 +82,8 @@ Values
 * **FontSizeString** - This is the part that comes after hypen in a font name e.g. Italic, Bold.
 * **Number** - A number, can be Int or Float.
 * **Hex** - The compacted hex string
-
+* **Image** - Specify the image to load.
+   * The string of the image name on your project
+   * Specify underscore "_" to load empty image
 
 
