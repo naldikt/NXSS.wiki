@@ -1,0 +1,1 @@
+NXSSNavigationController is a subclass of UINavigationController, intended to help style your UINavigationBar specific for the needs of current UIViewController.
