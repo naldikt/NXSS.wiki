@@ -70,7 +70,7 @@ Properties
 
 #### UINavigationItem
 
-As as UINavigationBar. For how to use this, see [NXSSNavigationController](https://github.com/naldikt/NXSS/wiki/NXSSNavigationController).
+Same as UINavigationBar. For how to use this, see [NXSSNavigationController](https://github.com/naldikt/NXSS/wiki/NXSSNavigationController).
 
 Values
 ----
