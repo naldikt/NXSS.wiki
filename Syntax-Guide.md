@@ -130,6 +130,8 @@ Nothing stopping you to import many files.
 
 NXSS has the ability to specify different styles for different UIControlState (e.g. for UIButton).  You will need to add a colon followed by the state name.  Valid values are :normal,  :highlighted,  :selected,  :disabled. Note that ":normal" is the same as specifying nothing at all.
 
+On the UIKit element (e.g. UIButton), all you need is just to assign the nxss class name to the instance. NXSS detects the state changes and applies the style accordingly.
+
 ```css
 
 .home-button-heart:normal {
