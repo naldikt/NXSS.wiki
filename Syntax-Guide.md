@@ -126,6 +126,23 @@ Nothing stopping you to import many files.
 
 ```
 
+# Control State
+
+NXSS has the ability to specify different styles for different UIControlState (e.g. for UIButton).  You will need to add a colon followed by the state name.  Valid values are :normal,  :highlighted,  :selected,  :disabled. Note that ":normal" is the same as specifying nothing at all.
+
+```css
+
+.home-button-heart:normal {
+  /* this could also be defined as just ".home-button-heart" */
+  @include icon-heart();
+}
+
+.home-button-heart:selected {
+  @include icon-heart-filled();
+}
+```
+
+
 # Assignment
 
 Similar to NUI, you can specify the rule sets to use two different ways:
