@@ -68,6 +68,10 @@ Properties
 * background-image *(Image)* - For Default metric.
 * shadown-image *(Image)*
 
+#### UINavigationItem
+
+As as UINavigationBar. For how to use this, see [NXSSNavigationController](https://github.com/naldikt/NXSS/wiki/NXSSNavigationController).
+
 Values
 ----
 
