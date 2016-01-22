@@ -1,4 +1,4 @@
-This property only works if the VC's preferredStatusBarStyle is called (aside from other [http://stackoverflow.com/questions/19013975/ios-7-and-later-set-status-bar-style-per-view-controller](basic configs))
+This property (preferred-status-bar-style) only works if the VC's preferredStatusBarStyle is called (aside from other [http://stackoverflow.com/questions/19013975/ios-7-and-later-set-status-bar-style-per-view-controller](basic configs))
 
 In most cases you'll need to do a little configuration to ensure it is called, by propagating the call properly from rootViewController to the view controller.
 
