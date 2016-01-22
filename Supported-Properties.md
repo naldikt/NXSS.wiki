@@ -76,7 +76,7 @@ Same as UINavigationBar. For how to use this, see [NXSSNavigationController](htt
 
 #### UIViewController
 
-* preferred-status-bar-style *(PreferredStatusBarStyle)* - Only works if its "preferredStatusBarStyle" is called. See [https://github.com/naldikt/NXSS/wiki/UIViewController.preferredStatusBarStyle](more))
+* preferred-status-bar-style *(PreferredStatusBarStyle)* - See [more](https://github.com/naldikt/NXSS/wiki/UIViewController.preferredStatusBarStyle)
 
 Values
 ----
