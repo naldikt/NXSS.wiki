@@ -1,5 +1,7 @@
 Here is the list of supported properties.  If what you're looking for is not here, then it doesn't exist and we'll need to support it.
 
+IF you can't get it to work, please contact Naldi. There's a good chance it's because the update hasn't made it to develop yet.
+
 Special Instructions
 ----
 
@@ -72,6 +74,10 @@ Properties
 
 Same as UINavigationBar. For how to use this, see [NXSSNavigationController](https://github.com/naldikt/NXSS/wiki/NXSSNavigationController).
 
+#### UIViewController
+
+* preferred-status-bar-style *(PreferredStatusBarStyle)* - Only works if its "preferredStatusBarStyle" is called. See [https://github.com/naldikt/NXSS/wiki/UIViewController.preferredStatusBarStyle](more))
+
 Values
 ----
 
@@ -89,5 +95,4 @@ Values
 * **Image** - Specify the image to load.
    * The string of the image name on your project
    * Specify underscore "_" to load empty image
-
-
+* **PreferredStatusBarStyle** - Specify the value for UIStatusBarStyle i.e. either  Default or LightContent
