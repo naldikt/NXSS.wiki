@@ -65,6 +65,7 @@ Properties
 * font-family *(FontFamilyString)*
 * font-style *(FontSizeString)*
 * font-size *(Number)* - Required.
+* bar-style *(BarStyle)*
 * color *(Color)* - Text Color
 * translucent *(Boolean)*
 * background-image *(Image)* - For Default metric.
@@ -92,6 +93,7 @@ Values
 * **FontSizeString** - This is the part that comes after hypen in a font name e.g. Italic, Bold.
 * **Number** - A number, can be Int or Float.
 * **Hex** - The compacted hex string
+* **BarStyle** - UIStatusBarStyle. Valid values are either (case insensitive):  Default or Black or BlackTranslucent
 * **Image** - Specify the image to load.
    * The string of the image name on your project
    * Specify underscore "_" to load empty image
