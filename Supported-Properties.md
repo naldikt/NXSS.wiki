@@ -85,8 +85,8 @@ Values
    * Sample:  rgba(255,255,255,1)
    * Sample:  #A43211 
    * Sample:  cyan
-* **GradientColor** - only supports linear-gradient to-bottom and to-right.
-   * Top to Bottom linear gradient e.g. linear-gradient( to bottom , #AB1212 , cyan )
+* **GradientColor** - only supports linear-gradient to-bottom and to-right. At least requires 2 colors, can theoretically take in unlimited numbers.
+   * Top to Bottom linear gradient e.g. linear-gradient( to bottom , #AB1212 , cyan , grey, yellow )
    * Left to Right linear gradient e.g. linear-gradient( to right , rgba(255,255,255,1) , $somePredefinedColorVariable )
 * **FontFamilyString** - Camel-cased base font name e.g. Helvetica, AmericanTypewriter, AvenirNext, Bakersville.
 * **FontSizeString** - This is the part that comes after hypen in a font name e.g. Italic, Bold.
