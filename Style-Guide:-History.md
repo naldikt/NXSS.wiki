@@ -24,6 +24,16 @@ NXSS has:
 
 * "Local" style: since the team likes to name class files according to the view, we can now do this without bloating the theme file.  The idea is to come up with one-style-file-per-xib convention.  Say you have "Home.xib", then we'll have "Home.nxss". Combined with [naming convention](https://github.com/naldikt/NXSS/wiki/Style-Guide:-Declaration-naming-convention), we can map each view to each class, and have that class includes a mixin declared in the theme file.
 
+i.e.
+
+```css
+.home-view-background {
+  @include color-view-background();   /* color-view-background is declared in theme file. */
+}
+```
+
+Note that nothing stopping you to declare a class "color-view-background" in theme file (instead of a mixin) and use it directly on the view.
+
 * "string" property in UIImageView / UIButton:  This is specifically designed to load the views with specific string. You can now declare ttf-icon in NXSS.
 
 
