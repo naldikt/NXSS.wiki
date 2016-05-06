@@ -89,6 +89,8 @@ Values
 * **GradientColor** - only supports linear-gradient to-bottom and to-right. At least requires 2 colors, can theoretically take in unlimited numbers.
    * Top to Bottom linear gradient e.g. linear-gradient( to bottom , #AB1212 , cyan , grey, yellow )
    * Left to Right linear gradient e.g. linear-gradient( to right , rgba(255,255,255,1) , $somePredefinedColorVariable )
+   * Top Left to Bottom Right e.g. linear-gradient( to bottom right , ... )
+   * Top Right to Bottom Left e.g. linear-gradient( to bottom left , ... )
 * **FontFamilyString** - Camel-cased base font name e.g. Helvetica, AmericanTypewriter, AvenirNext, Bakersville.
 * **FontSizeString** - This is the part that comes after hypen in a font name e.g. Italic, Bold.
 * **Number** - A number, can be Int or Float.
