@@ -5,9 +5,9 @@ Back when NUI was the law of the land we had a string of issues:
 
 * NUI didn't have much refactoring ability, resulting to copy-pasting style-declarations all over the file.
  
-* No style-master resulted to not having conventions and no one enforced the class-name to be functional instead of view-specific. Plus design kept changing their minds and not wanting to commit to some conventions. We ended up creating a new class name for a font with only a 1 size difference instead of telling design to stop doing this.
+* No style-master resulted to not having conventions and no one enforced the class-name to be functional instead of view-specific. Design kept changing specifications and not wanting to commit to agreed conventions. We ended up creating a new class name for a font with only a 1 size difference due to ever changing requirements.
 
-* One huge theme file (~2000 lines), difficult to find anything. No one will spend time reading 2000 lines of style. We're left with view-specific class name such as "playlist-save-button" or "profile-bg-view"; which possibly is not a bad thing if properly refactored but that wasn't the case. Each class is a duplication of an existing class.
+* One huge theme file (~2000 lines), difficult to find anything. No one will spend time reading 2000 lines of style. We're left with view-specific class name such as "playlist-save-button" or "profile-bg-view"; which possibly is not a bad thing if properly refactored but that wasn't the case. Each class is a duplication of an existing class due to lack of reusability.
 
 * Since we're using TTF as icons, NUI didn't have such support. We ended up styling images in the code instead of in style file.
 
